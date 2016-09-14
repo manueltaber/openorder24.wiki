@@ -1,6 +1,6 @@
-**NOTE: These are Coding Guidelines for TypeScript Contributors.**
+**NOTE: These are Coding Guidelines for openorder24 Contributors.**
 
-While these guidelines are mainly **meant for contributors to the TypeScript project**, certain suggestions apply as to how idiomatic TypeScript code should be written (e.g. the "Names" and "Style" sections).
+While these guidelines are mainly **meant for contributors to the openorder24 project**, certain suggestions apply as to how idiomatic TypeScript code should be written (e.g. the "Names" and "Style" sections).
 
 **Please do not file issues about these guidelines.**
 
